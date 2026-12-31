@@ -1,0 +1,6 @@
+# Raw, uncompressed source media. Web versions are generated into media/ by tools/build_media.py.
+artifacts/
+__pycache__/
+
+# Private footage, shared on request only. The repo is public: never commit it.
+media/kinesthetiq*.mp4
